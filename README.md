@@ -10,7 +10,7 @@ To set up the project locally, follow these steps:
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/PWskills-DataScienceTeam/myntra-review-scrapper.git
+   git clone https://github.com/akhand-pratap-sir/Myntra-Scraper.git
    cd myntra-review-scraper
    ```
 
